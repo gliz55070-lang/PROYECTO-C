@@ -1,0 +1,42 @@
+APLICACION DE ESCRITORIO "LLEGA ORION A LA LUNA?" (orion_app.c)
+=================================================================
+
+Archivos
+--------
+orion_app.c         Codigo fuente de la aplicacion (C + API de Windows).
+orion.exe           La aplicacion ya compilada. Se abre con doble clic.
+compilar_orion.bat  Vuelve a compilar orion.exe y lo abre (necesita gcc / MinGW-w64).
+capturas_orion.bat  Genera una imagen de cada pantalla en la carpeta "capturas".
+
+Como abrirla en otra PC
+-----------------------
+1. Copiar la carpeta (o al menos orion.exe) a la otra computadora.
+2. Doble clic en orion.exe. Solo usa archivos que ya trae Windows 10 y 11.
+   Si Windows muestra "Windows protegio su PC": "Mas informacion" -> "Ejecutar de todas formas".
+   Si dice que una directiva de "Control de aplicaciones" la bloqueo, esa PC tiene
+   activado Control inteligente de aplicaciones: probar en otra.
+3. Si se tiene gcc instalado, tambien se puede hacer doble clic en compilar_orion.bat.
+
+Que revisar (lista de prueba)
+-----------------------------
+[ ] Portada: se lee la consigna completa y los 5 integrantes, sin texto cortado.
+[ ] Simulador: al mover "Velocidad TLI" a 10.910 m/s el semaforo pasa de rojo a verde.
+    Al mover la masa, el semaforo no cambia.
+[ ] Inciso a: "Iniciar" anima las dos naves; "Pausar", "Reiniciar" y "Escala didactica" funcionan.
+[ ] Inciso b, Resolvelo vos: escribir 3089 y "Comprobar" -> dice "Te dio el doble".
+    Escribir 1544,5 -> "Correcto". "Ver la resolucion" muestra los 4 pasos.
+[ ] Inciso b, Laboratorio: elegir una prediccion; aparece la segunda y el laboratorio.
+    "Velocidad x2" -> K nueva = K x 4,00 y el grafico marca el punto.
+[ ] Inciso b, Comparaciones: Mas/Menos en cada ejemplo muestra si es correcto.
+[ ] Inciso c: "Animar bolita" la hace subir el pozo; se frena y dice que vuelve a caer.
+[ ] Inciso d: nivel 1 con poco combustible -> "No alcanza"; con ~45.000 kg -> "Justo".
+    Nivel 2: elegir prediccion, cargar ~8.300 kg -> "Justo". Nivel 3: primero no alcanza
+    la ida (la trampa), subiendo el tanque de ida -> "Mision posible". Nivel 4: resumen.
+[ ] Barrido: la barra negra marca la velocidad elegida.
+[ ] Desarrollo: "Guardar informe .txt" crea informe_TLI.txt al lado de orion.exe.
+
+Capturas para revisar el diseno
+-------------------------------
+Doble clic en capturas_orion.bat (necesita gcc). La ventana se abre, recorre todas
+las pantallas sola y se cierra. Las imagenes quedan en la carpeta "capturas"
+(cap_0.bmp ... cap_d4.bmp). Mandarlas para revisar como se ve cada pantalla.
